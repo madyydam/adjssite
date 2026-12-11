@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="ADJS Ledger Logo">
+  <defs>
+    <linearGradient id="adjsBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d3c2b" />
+      <stop offset="100%" stop-color="#2f5e44" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#adjsBg)" />
+  <rect x="34" y="21" width="58" height="5" rx="2.5" fill="#8bd1a3" />
+  <rect x="65" y="21" width="4" height="12" fill="#8bd1a3" />
+  <rect x="27" y="50" width="22" height="38" rx="2" fill="#f5fbf6" />
+  <rect x="32" y="56" width="12" height="8" rx="1" fill="#1d3c2b" />
+  <rect x="32" y="70" width="12" height="8" rx="1" fill="#1d3c2b" />
+  <rect x="54" y="30" width="25" height="58" rx="2" fill="#b7e4c5" />
+  <rect x="60" y="38" width="13" height="9" rx="1" fill="#1d3c2b" />
+  <rect x="60" y="53" width="13" height="9" rx="1" fill="#1d3c2b" />
+  <rect x="60" y="68" width="13" height="9" rx="1" fill="#1d3c2b" />
+  <rect x="84" y="59" width="17" height="29" rx="2" fill="#dcf2e3" />
+  <rect x="89" y="66" width="7" height="10" rx="1" fill="#1d3c2b" />
+  <rect x="23" y="92" width="82" height="12" rx="4" fill="#67ae80" />
+</svg>
